@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, Helvetica, Arial, sans-serif"><defs><radialGradient id="bg" cx="30%" cy="0%" r="110%"><stop offset="0" stop-color="#123250"/><stop offset=".55" stop-color="#0b1622"/><stop offset="1" stop-color="#08101a"/></radialGradient><linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#56b6bb"/><stop offset="1" stop-color="#44a8e7"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#44a8e7" stop-opacity=".45"/><stop offset="1" stop-color="#44a8e7" stop-opacity="0"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<text x="60" y="72" fill="#95a0ab" font-size="15">Snowflake · dbt Cloud · Tableau</text>
+<text x="60" y="112" fill="#fff" font-size="34" font-weight="700" letter-spacing="-1">Customer Attrition</text>
+<g><rect x='60' y='140' width='160' height='72' rx='16' fill='#0f1925' stroke='#223042'/><text x='76' y='166' fill='#95a0ab' font-size='12'>Customers</text><text x='76' y='196' fill='#fff' font-size='24' font-weight='700'>3,441</text></g><g><rect x='236' y='140' width='160' height='72' rx='16' fill='#0f1925' stroke='#223042'/><text x='252' y='166' fill='#95a0ab' font-size='12'>Attrition rate</text><text x='252' y='196' fill='#f28b8b' font-size='24' font-weight='700'>16%</text></g><g><rect x='412' y='140' width='160' height='72' rx='16' fill='#0f1925' stroke='#223042'/><text x='428' y='166' fill='#95a0ab' font-size='12'>Revenue at risk</text><text x='428' y='196' fill='#56b6bb' font-size='24' font-weight='700'>$1.6M+</text></g><g><rect x='588' y='140' width='152' height='72' rx='16' fill='#0f1925' stroke='#223042'/><text x='604' y='166' fill='#95a0ab' font-size='12'>High-value at risk</text><text x='604' y='196' fill='#fff' font-size='24' font-weight='700'>28</text></g>
+<rect x="60" y="232" width="400" height="228" rx="22" fill="#0f1925" stroke="#223042"/>
+<text x="82" y="264" fill="#95a0ab" font-size="13">Attrition by income band</text>
+<rect x='92' y='318' width='40' height='118' rx='8' fill='#ef6b6b'/>
+<rect x='162' y='340' width='40' height='96' rx='8' fill='#44a8e7'/>
+<rect x='232' y='356' width='40' height='80' rx='8' fill='#44a8e7'/>
+<rect x='302' y='364' width='40' height='72' rx='8' fill='#44a8e7'/>
+<rect x='372' y='376' width='40' height='60' rx='8' fill='#44a8e7'/>
+<g fill="#5b6878" font-size="11" text-anchor="middle"><text x="112" y="452">&lt;40K</text><text x="182" y="452">40–60K</text><text x="252" y="452">60–80K</text><text x="322" y="452">80–120K</text><text x="392" y="452">120K+</text></g>
+<rect x="480" y="232" width="260" height="228" rx="22" fill="#0f1925" stroke="#223042"/>
+<text x="502" y="264" fill="#95a0ab" font-size="13">Transactions before churn</text>
+<path d="M502 300 C540 296 570 304 600 320 C630 336 650 380 718 420 L718 440 L502 440 Z" fill="url(#fade)" opacity=".7"/>
+<path d="M502 300 C540 296 570 304 600 320 C630 336 650 380 718 420" fill="none" stroke="url(#blue)" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="718" cy="420" r="6" fill="#ef6b6b"/><circle cx="718" cy="420" r="16" fill="#ef6b6b" opacity=".3" filter="url(#glow)"/>
+<text x="600" y="296" fill="#f28b8b" font-size="12" font-weight="600">early warning</text>
+</svg>

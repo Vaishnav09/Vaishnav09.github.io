@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, Helvetica, Arial, sans-serif"><defs><radialGradient id="bg" cx="30%" cy="0%" r="110%"><stop offset="0" stop-color="#123250"/><stop offset=".55" stop-color="#0b1622"/><stop offset="1" stop-color="#08101a"/></radialGradient><linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#56b6bb"/><stop offset="1" stop-color="#44a8e7"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#44a8e7" stop-opacity=".45"/><stop offset="1" stop-color="#44a8e7" stop-opacity="0"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g fill="none" stroke="#1a2532" stroke-width="1"><line x1='60' x2='740' y1='190' y2='190'/>
+<line x1='60' x2='740' y1='250' y2='250'/>
+<line x1='60' x2='740' y1='310' y2='310'/>
+<line x1='60' x2='740' y1='370' y2='370'/>
+<line x1='60' x2='740' y1='430' y2='430'/></g>
+<text x="60" y="72" fill="#95a0ab" font-size="15">Weekly demand · 12-week forecast</text>
+<text x="60" y="112" fill="#fff" font-size="34" font-weight="700" letter-spacing="-1">Demand Planner</text>
+<g><rect x="512" y="56" width="108" height="64" rx="16" fill="#0f1925" stroke="#223042"/><text x="528" y="80" fill="#95a0ab" font-size="12">SMAPE</text><text x="528" y="107" fill="#fff" font-size="22" font-weight="700">3.47%</text></g>
+<g><rect x="632" y="56" width="108" height="64" rx="16" fill="#0f1925" stroke="#223042"/><text x="648" y="80" fill="#95a0ab" font-size="12">Late orders</text><text x="648" y="107" fill="#f28b8b" font-size="22" font-weight="700">54.8%</text></g>
+<path d="M480 300 C520 280 560 250 600 262 C640 274 680 230 740 218 L740 330 C680 344 640 380 600 368 C560 356 520 380 480 330 Z" fill="#44a8e7" opacity=".22"/>
+<path d="M60 360 L100 330 L140 345 L180 300 L220 318 L260 280 L300 305 L340 270 L380 292 L420 262 L460 290 L480 312 L480 500 L60 500 Z" fill="url(#fade)" opacity=".7"/>
+<polyline points="60,360 100,330 140,345 180,300 220,318 260,280 300,305 340,270 380,292 420,262 460,290 480,312" fill="none" stroke="#eef2f7" stroke-width="3" stroke-linejoin="round"/>
+<path d="M480 312 C520 300 560 300 600 314 C640 326 680 290 740 272" fill="none" stroke="url(#blue)" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+<line x1="480" x2="480" y1="160" y2="450" stroke="#44a8e7" stroke-dasharray="3 5"/>
+<rect x="430" y="150" width="100" height="26" rx="13" fill="#44a8e7"/><text x="480" y="168" fill="#fff" font-size="12" font-weight="600" text-anchor="middle">Forecast →</text>
+<circle cx="740" cy="272" r="7" fill="#56b6bb"/><circle cx="740" cy="272" r="16" fill="#56b6bb" opacity=".25" filter="url(#glow)"/>
+<g font-size="12" fill="#5b6878"><text x='60' y='462'>W1</text>
+<text x='157' y='462'>W24</text>
+<text x='254' y='462'>W48</text>
+<text x='351' y='462'>W72</text>
+<text x='448' y='462'>W96</text>
+<text x='545' y='462'>W120</text>
+<text x='642' y='462'>W144</text>
+<text x='739' y='462'>+12</text></g>
+</svg>

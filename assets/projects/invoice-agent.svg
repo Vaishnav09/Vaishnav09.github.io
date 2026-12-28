@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, Helvetica, Arial, sans-serif"><defs><radialGradient id="bg" cx="30%" cy="0%" r="110%"><stop offset="0" stop-color="#123250"/><stop offset=".55" stop-color="#0b1622"/><stop offset="1" stop-color="#08101a"/></radialGradient><linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#56b6bb"/><stop offset="1" stop-color="#44a8e7"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#56b6bb"/></marker></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<text x="60" y="72" fill="#95a0ab" font-size="15">Claude reads · code checks · people approve</text>
+<text x="60" y="112" fill="#fff" font-size="34" font-weight="700" letter-spacing="-1">Invoice Review Agent</text>
+<g><rect x="512" y="56" width="108" height="64" rx="16" fill="#0f1925" stroke="#223042"/><text x="528" y="80" fill="#95a0ab" font-size="12">Decisions</text><text x="528" y="107" fill="#fff" font-size="22" font-weight="700">100%</text></g>
+<g><rect x="632" y="56" width="108" height="64" rx="16" fill="#0f1925" stroke="#223042"/><text x="648" y="80" fill="#95a0ab" font-size="12">False approvals</text><text x="648" y="107" fill="#4fc39a" font-size="22" font-weight="700">0</text></g>
+
+<!-- pipeline -->
+<g fill="none" stroke="#56b6bb" stroke-width="2" marker-end="url(#arr)">
+  <path d="M172 210 H196"/>
+  <path d="M352 210 H376"/>
+  <path d="M532 196 C548 196 548 176 566 176"/>
+  <path d="M532 224 C548 224 548 246 566 246"/>
+</g>
+<!-- inbox -->
+<rect x="60" y="160" width="112" height="100" rx="18" fill="#0f1925" stroke="#2c4a66"/>
+<rect x="88" y="182" width="56" height="38" rx="6" fill="none" stroke="#44a8e7" stroke-width="2"/>
+<path d="M88 184 L116 204 L144 184" fill="none" stroke="#44a8e7" stroke-width="2"/>
+<text x="116" y="244" fill="#e0e5eb" font-size="13" font-weight="600" text-anchor="middle">Email inbox</text>
+<!-- claude extract -->
+<rect x="200" y="150" width="152" height="120" rx="18" fill="#0f1925" stroke="#44a8e7"/>
+<text x="216" y="176" fill="#fff" font-size="13" font-weight="700">Claude extracts</text>
+<g font-size="11" fill="#95a0ab">
+  <text x="216" y="200">vendor</text><rect x="276" y="192" width="60" height="7" rx="3.5" fill="#1a2532"/><rect x="276" y="192" width="57" height="7" rx="3.5" fill="#4fc39a"/>
+  <text x="216" y="220">PO #</text><rect x="276" y="212" width="60" height="7" rx="3.5" fill="#1a2532"/><rect x="276" y="212" width="54" height="7" rx="3.5" fill="#4fc39a"/>
+  <text x="216" y="240">total</text><rect x="276" y="232" width="60" height="7" rx="3.5" fill="#1a2532"/><rect x="276" y="232" width="58" height="7" rx="3.5" fill="#4fc39a"/>
+  <text x="216" y="260">bank</text><rect x="276" y="252" width="60" height="7" rx="3.5" fill="#1a2532"/><rect x="276" y="252" width="30" height="7" rx="3.5" fill="#eeb154"/>
+</g>
+<!-- checks -->
+<rect x="380" y="150" width="152" height="120" rx="18" fill="#0f1925" stroke="#2c4a66"/>
+<text x="396" y="176" fill="#fff" font-size="13" font-weight="700">checks.py</text>
+<text x="516" y="176" fill="#56b6bb" font-size="11" font-weight="700" text-anchor="end">22 rules</text>
+<g font-size="11" fill="#e0e5eb">
+  <circle cx="401" cy="196" r="5" fill="#4fc39a"/><text x="413" y="200">PO match</text>
+  <circle cx="401" cy="216" r="5" fill="#4fc39a"/><text x="413" y="220">Price vs contract</text>
+  <circle cx="401" cy="236" r="5" fill="#ef6b6b"/><text x="413" y="240">Duplicate</text>
+  <circle cx="401" cy="256" r="5" fill="#4fc39a"/><text x="413" y="260">Approval + SoD</text>
+</g>
+<!-- outcomes -->
+<rect x="570" y="150" width="170" height="54" rx="16" fill="#0f1925" stroke="#4fc39a" stroke-opacity=".7"/>
+<text x="586" y="173" fill="#4fc39a" font-size="12" font-weight="700">Clean</text>
+<text x="586" y="192" fill="#e0e5eb" font-size="12">Unpaid bill in QuickBooks</text>
+<rect x="570" y="220" width="170" height="54" rx="16" fill="#0f1925" stroke="#eeb154" stroke-opacity=".7"/>
+<text x="586" y="243" fill="#eeb154" font-size="12" font-weight="700">Needs review</text>
+<text x="586" y="262" fill="#e0e5eb" font-size="12">Slack DM to approver</text>
+
+<!-- review log -->
+<rect x="60" y="300" width="680" height="160" rx="22" fill="#0f1925" stroke="#223042"/>
+<text x="84" y="330" fill="#95a0ab" font-size="13">Review log</text>
+<text x="716" y="330" fill="#95a0ab" font-size="12" text-anchor="end">~$0.14 per invoice</text>
+<g font-size="12">
+  <line x1="84" y1="344" x2="716" y2="344" stroke="#1a2532"/>
+  <text x="84" y="366" fill="#e0e5eb">Office supplies</text><text x="330" y="366" fill="#95a0ab">PO matched · within contract</text>
+  <rect x="614" y="353" width="102" height="20" rx="10" fill="#4fc39a" fill-opacity=".15"/><text x="665" y="367" fill="#4fc39a" font-weight="700" text-anchor="middle">Posted</text>
+  <line x1="84" y1="380" x2="716" y2="380" stroke="#1a2532"/>
+  <text x="84" y="402" fill="#e0e5eb">IT services</text><text x="330" y="402" fill="#95a0ab">Same invoice sent twice</text>
+  <rect x="614" y="389" width="102" height="20" rx="10" fill="#ef6b6b" fill-opacity=".15"/><text x="665" y="403" fill="#ef6b6b" font-weight="700" text-anchor="middle">Duplicate</text>
+  <line x1="84" y1="416" x2="716" y2="416" stroke="#1a2532"/>
+  <text x="84" y="438" fill="#e0e5eb">Freight</text><text x="330" y="438" fill="#95a0ab">Bank details changed · Controller</text>
+  <rect x="614" y="425" width="102" height="20" rx="10" fill="#eeb154" fill-opacity=".15"/><text x="665" y="439" fill="#eeb154" font-weight="700" text-anchor="middle">Review</text>
+</g>
+</svg>

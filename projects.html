@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>All Projects · Vaishnav Mulay</title>
+  <meta name="description" content="All projects by Vaishnav Mulay: AI agents, analytics engineering pipelines, BI dashboards and machine learning, with tools used and results." />
+  <meta name="author" content="Vaishnav Mulay" />
+  <meta name="theme-color" content="#08101a" />
+
+  <meta property="og:url" content="https://vaishnav09.github.io/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="All Projects · Vaishnav Mulay" />
+  <meta property="og:description" content="3 years turning complex operational and financial data into clear insights with SQL, Power BI, Python, Snowflake and dbt." />
+  <meta property="og:image" content="https://vaishnav09.github.io/assets/og.png?v=2" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="All Projects · Vaishnav Mulay" />
+  <meta name="twitter:description" content="3 years turning complex operational and financial data into clear insights with SQL, Power BI, Python, Snowflake and dbt." />
+  <meta name="twitter:image" content="https://vaishnav09.github.io/assets/og.png?v=2" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=21" />
+</head>
+<body class="page-projects">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Vaishnav Mulay</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About Me</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#stack">Tech Stack</a></li>
+        <li class="nav-contact-mobile"><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-sm nav-cta" href="index.html#contact">Contact</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container page-head">
+      <a class="back" href="index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to home</a>
+      <h1 class="section-title">All Projects</h1>
+      <p class="page-lead">AI agents, analytics engineering pipelines, BI dashboards and machine learning. Each card lists the tools used and the result.</p>
+      <div class="page-tools">
+        <div class="toggle" role="tablist" aria-label="Filter projects">
+          <button role="tab" aria-selected="true" data-filter="all" class="on">All</button>
+          <button role="tab" aria-selected="false" data-filter="ai">AI &amp; ML</button>
+          <button role="tab" aria-selected="false" data-filter="engineering">Data Engineering</button>
+          <button role="tab" aria-selected="false" data-filter="analytics">Analytics &amp; BI</button>
+        </div>
+        <p class="shown" aria-live="polite">Showing <b id="shown-count">9</b> projects</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="grid-projects" id="all-grid" data-projects="all"></div>
+    </section>
+
+    <section class="section container">
+      <div class="card contact-card">
+        <h2 class="section-title">Like what you see?</h2>
+        <p class="contact-lead">I'm open to full-time roles in analytics consulting, process mining, ERP analytics, business transformation and AI automation.</p>
+        <a class="btn btn-lg" href="index.html#contact">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Vaishnav Mulay</span>
+  </footer>
+
+  <!-- shared icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></symbol>
+    <symbol id="ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="tab" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3v6M9 6h6M12 15v6M9 18h6M5 9v6M2 12h6M19 9v6M16 12h6"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></g></symbol>
+  </svg>
+
+  <script src="assets/projects-data.js?v=20"></script>
+  <script src="main.js?v=20"></script>
+  <script src="motion.js?v=21"></script>
+</body>
+</html>
